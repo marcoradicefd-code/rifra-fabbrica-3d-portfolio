@@ -8,6 +8,7 @@ Animated, interactive 3D reconstruction of the **RiFRA** kitchen factory in Gern
 
 > Conceived and developed by **Marco Radice** for Luxury Academy, with Claude Code.
 > This is a **public portfolio copy**: the commit history, internal working notes and client material (saved website pages, staff photos) have been removed.
+> RiFRA has authorised the publication of this project.
 
 ## The three parts
 

@@ -8,6 +8,7 @@ Ricostruzione 3D animata e interattiva della fabbrica di cucine **RiFRA** di Ger
 
 > Progetto ideato e sviluppato da **Marco Radice** per Luxury Academy, con Claude Code.
 > Questa è una **copia pubblica per portfolio**: lo storico dei commit, le note interne di lavoro e il materiale del cliente (pagine del sito salvate, foto del personale) sono stati rimossi.
+> RiFRA ha autorizzato la pubblicazione di questo progetto.
 
 ## Le tre parti
 

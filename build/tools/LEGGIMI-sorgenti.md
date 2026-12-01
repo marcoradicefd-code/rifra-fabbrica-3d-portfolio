@@ -44,4 +44,4 @@ node controlli/collisioni.js             # persone e macchine: atteso Â«Casi: 0Â
   - Non cambiare a runtime il colore di un materiale condiviso.
 - **Animazioni** deterministiche nel tempo `t`.
 - **Dopo modifiche** a reparti, arredi, persone o macchine, rilanciare il controllo collisioni.
-- **Non pubblicare** senza l'autorizzazione di RiFRA.
+- RiFRA ha **autorizzato la pubblicazione** di questo materiale.

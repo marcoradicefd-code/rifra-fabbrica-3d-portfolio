@@ -30,4 +30,4 @@ Il giro riparte da solo; la rotazione libera è disattivata.
 NOTE
 - Non va installato nulla e non manda dati a nessuno: nessuna richiesta a internet.
 - Se lo schermo resta grigio: aggiorna il browser o prova con Chrome.
-- Materiale riservato di RiFRA: non pubblicarlo senza autorizzazione.
+- RiFRA ha autorizzato la pubblicazione di questo materiale.

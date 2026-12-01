@@ -26,6 +26,6 @@ DA INVIARE AL CLIENTE
 IMPRONTE.sha256 — impronte SHA-256 dei file consegnati (verifica: shasum -a 256 -c IMPRONTE.sha256).
 
 NOTE
-- Materiale riservato di RiFRA: non pubblicare senza autorizzazione.
+- RiFRA ha autorizzato la pubblicazione di questo materiale.
 - Il codice contiene anche i documenti di lavoro (HANDOFF.md, VERBALE-revisione.md, ricerca/): note interne, nomi,
   decisioni. Se il cliente non deve vederli, mandare solo le due pagine .html.
